@@ -39,7 +39,7 @@
 ## 复现
 
 ```bash
-pip install pandas numpy scipy scikit-learn matplotlib
+pip install -r requirements.txt
 python src/analysis.py        # 输出 output/ 图表 + metrics.json
 python src/build_report.py    # 生成 public/index.html 静态报告
 ```
