@@ -1,0 +1,8 @@
+# churn-survival 运行依赖
+# Python 3.9+
+numpy>=1.23,<3
+pandas>=1.5,<3
+scipy>=1.9,<2
+scikit-learn>=1.0,<2
+matplotlib>=3.6,<4
+openpyxl>=3.0,<4    # 读取 data/Online_Retail.xlsx，缺失会在 pd.read_excel 处报错
